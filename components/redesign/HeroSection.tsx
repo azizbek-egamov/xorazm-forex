@@ -26,29 +26,29 @@ export default function HeroSection() {
             Treydingni 0 dan o‘rganing, tajribali mentorlar bilan amaliyot qiling va maqsadingizga mos kurs yoki prop hisobni tanlang.
           </p>
 
-          {/* Eye-catching New Year Promo & Free Lessons Buttons */}
+          {/* Clean Brand Red & White New Year Promo CTA */}
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <a
               href={siteContacts.promoSiteUrl}
               target="_blank"
               rel="noreferrer"
-              className="group relative inline-flex items-center gap-3.5 overflow-hidden rounded-2xl border-2 border-amber-300 bg-gradient-to-r from-red-800 via-red-700 to-rose-700 px-6 py-4 text-white shadow-xl shadow-red-700/30 transition duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-red-700/45"
+              className="group relative inline-flex items-center gap-3.5 rounded-2xl border border-red-200 bg-white px-5 py-3.5 text-slate-950 shadow-lg shadow-red-900/10 transition duration-300 hover:-translate-y-0.5 hover:border-red-600 hover:shadow-xl hover:shadow-red-900/15"
             >
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-slate-950 shadow-md transition group-hover:scale-110 group-hover:-rotate-6">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-red-700 text-white shadow-md shadow-red-700/20 transition group-hover:scale-105">
                 <Gift className="h-5 w-5" />
               </span>
               <div className="text-left">
-                <span className="flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-amber-300">
+                <span className="flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-red-700">
                   <Sparkles className="h-3 w-3" />
-                  Yangi yil aksiyasi • Cheklangan
+                  Yangi yil aksiyasi
                 </span>
-                <span className="block text-base font-black text-white">
-                  1+1 Prop &amp; Sovg‘ali kurslarga o‘tish
+                <span className="block text-base font-black text-slate-950">
+                  1+1 Prop &amp; Sovg‘ali kurslar
                 </span>
               </div>
-              <span className="ml-1 inline-flex items-center gap-1 rounded-full bg-amber-400 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-slate-950 shadow-sm">
-                <span>1+1</span>
-                <ArrowRight className="h-3 w-3 transition group-hover:translate-x-0.5" />
+              <span className="ml-1 inline-flex items-center gap-1 rounded-full bg-red-700 px-3.5 py-1.5 text-xs font-black text-white transition group-hover:bg-red-800">
+                <span>O‘tish</span>
+                <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
               </span>
             </a>
 
@@ -56,13 +56,13 @@ export default function HeroSection() {
               href={siteContacts.telegramChannel}
               target="_blank"
               rel="noreferrer"
-              className="group inline-flex items-center gap-3 rounded-2xl border-2 border-sky-200 bg-sky-50 px-5 py-3.5 text-sky-950 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-sky-400 hover:bg-sky-100"
+              className="group inline-flex items-center gap-3 rounded-2xl border border-slate-200 bg-white px-5 py-3.5 text-slate-900 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-slate-400"
             >
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sky-600 text-white transition group-hover:scale-105">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-slate-100 text-red-700 transition group-hover:bg-red-50">
                 <Send className="h-4 w-4" />
               </span>
               <div className="text-left">
-                <span className="block text-[10px] font-black uppercase tracking-wider text-sky-700">
+                <span className="block text-[10px] font-extrabold uppercase tracking-wider text-slate-500">
                   Bepul taklif
                 </span>
                 <span className="block text-sm font-black text-slate-900">

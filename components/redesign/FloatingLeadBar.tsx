@@ -28,14 +28,14 @@ export default function FloatingLeadBar() {
             href={siteContacts.promoSiteUrl}
             target="_blank"
             rel="noreferrer"
-            className="flex items-center gap-3 rounded-2xl border-2 border-amber-300 bg-gradient-to-r from-red-800 via-red-700 to-rose-700 p-3 text-white shadow-md transition hover:brightness-105"
+            className="flex items-center gap-3 rounded-2xl bg-red-700 p-3 text-white shadow-md transition hover:bg-red-800"
           >
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-slate-950">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/20 text-white">
               <Gift className="h-5 w-5" />
             </span>
             <div className="text-left">
               <strong className="block text-xs font-black">YANGI YIL AKSIYASI</strong>
-              <span className="text-[11px] text-amber-200">1+1 Prop &amp; Sovg‘ali kurslar</span>
+              <span className="text-[11px] text-red-100">1+1 Prop &amp; Sovg‘ali kurslar</span>
             </div>
           </a>
 
@@ -136,13 +136,13 @@ export default function FloatingLeadBar() {
           href={siteContacts.promoSiteUrl}
           target="_blank"
           rel="noreferrer"
-          className="group hidden items-center gap-2.5 rounded-full border-2 border-amber-300 bg-gradient-to-r from-red-800 via-red-700 to-rose-700 py-2.5 pl-3.5 pr-4 text-xs font-black text-white shadow-xl shadow-red-700/35 transition duration-300 hover:scale-105 md:inline-flex"
+          className="group hidden items-center gap-2 rounded-full bg-red-700 py-2.5 pl-3.5 pr-4 text-xs font-black text-white shadow-xl shadow-red-900/25 transition duration-300 hover:scale-105 hover:bg-red-800 md:inline-flex"
         >
-          <span className="relative flex h-2.5 w-2.5">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-300 opacity-75"></span>
-            <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-amber-400"></span>
+          <span className="relative flex h-2 w-2">
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-white opacity-75"></span>
+            <span className="relative inline-flex h-2 w-2 rounded-full bg-white"></span>
           </span>
-          <Gift className="h-4 w-4 text-amber-300 transition group-hover:rotate-12" />
+          <Gift className="h-4 w-4 text-white transition group-hover:rotate-12" />
           <span>YANGI YIL AKSIYASI</span>
         </a>
 

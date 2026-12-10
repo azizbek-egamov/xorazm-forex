@@ -28,11 +28,11 @@ export default function CorporateHeader() {
       <div className="bg-gradient-to-r from-red-800 via-red-700 to-red-900 px-3 py-2 text-white">
         <div className="mx-auto flex max-w-[1440px] items-center justify-between text-xs sm:px-6 lg:px-10">
           <div className="flex items-center gap-2 truncate font-semibold">
-            <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-amber-400 text-slate-950">
+            <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/20 text-white">
               <Gift className="h-3 w-3" />
             </span>
             <span className="truncate">
-              🎄 <strong className="text-amber-300">YANGI YIL AKSIYASI:</strong> 1+1 Prop hisob va sovg‘ali o‘quv kurslari!
+              <strong className="text-white">YANGI YIL AKSIYASI:</strong> 1+1 Prop hisob va sovg‘ali o‘quv kurslari!
             </span>
           </div>
           <div className="flex shrink-0 items-center gap-2">
@@ -40,7 +40,7 @@ export default function CorporateHeader() {
               href={siteContacts.promoSiteUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-full bg-amber-400 px-3.5 py-1 font-black text-slate-950 shadow-sm transition hover:bg-amber-300"
+              className="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1 font-black text-red-700 shadow-sm transition hover:bg-red-50"
             >
               <Sparkles className="h-3 w-3" />
               <span>Aksiyaga o‘tish</span>
@@ -117,7 +117,7 @@ export default function CorporateHeader() {
             href={siteContacts.promoSiteUrl}
             target="_blank"
             rel="noreferrer"
-            className="hidden items-center gap-2 rounded-xl border border-amber-300 bg-gradient-to-r from-amber-50 to-red-50 px-3 py-2.5 text-xs font-black text-red-800 shadow-sm transition hover:-translate-y-0.5 hover:border-amber-400 xl:flex"
+            className="hidden items-center gap-2 rounded-xl border border-red-200 bg-red-50 px-3 py-2.5 text-xs font-black text-red-700 shadow-sm transition hover:-translate-y-0.5 hover:border-red-300 hover:bg-red-100 xl:flex"
             title="Yangi Yil Aksiyasiga o‘tish"
           >
             <Gift className="h-3.5 w-3.5 text-red-700" />
@@ -194,18 +194,18 @@ export default function CorporateHeader() {
             href={siteContacts.promoSiteUrl}
             target="_blank"
             rel="noreferrer"
-            className="mb-3 flex items-center justify-between rounded-2xl border-2 border-amber-300 bg-gradient-to-r from-red-800 via-red-700 to-rose-700 p-4 text-white shadow-lg shadow-red-700/25"
+            className="mb-3 flex items-center justify-between rounded-2xl bg-red-700 p-4 text-white shadow-lg shadow-red-900/20"
           >
             <div className="flex items-center gap-3">
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-slate-950">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/20 text-white">
                 <Gift className="h-5 w-5" />
               </span>
               <div>
                 <strong className="block text-sm font-black">YANGI YIL AKSIYASI</strong>
-                <span className="text-xs text-amber-200">1+1 Prop &amp; Sovg‘ali kurslar</span>
+                <span className="text-xs text-red-100">1+1 Prop &amp; Sovg‘ali kurslar</span>
               </div>
             </div>
-            <Sparkles className="h-5 w-5 text-amber-300" />
+            <Sparkles className="h-5 w-5 text-white" />
           </a>
 
           {/* Telegram AI Bot in Mobile */}
