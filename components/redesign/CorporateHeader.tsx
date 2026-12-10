@@ -28,32 +28,31 @@ export default function CorporateHeader() {
       <div className="bg-gradient-to-r from-red-800 via-red-700 to-red-900 px-3 py-2 text-white">
         <div className="mx-auto flex max-w-[1440px] items-center justify-between text-xs sm:px-6 lg:px-10">
           <div className="flex items-center gap-2 truncate font-semibold">
-            <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/20">
-              <Gift className="h-3 w-3 text-amber-300" />
+            <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-amber-400 text-slate-950">
+              <Gift className="h-3 w-3" />
             </span>
             <span className="truncate">
-              0 dan boshlovchilar uchun: <strong className="text-amber-300">BEPUL darsliklar</strong> va tahlillar Telegram kanalimizda!
+              🎄 <strong className="text-amber-300">YANGI YIL AKSIYASI:</strong> 1+1 Prop hisob va sovg‘ali o‘quv kurslari!
             </span>
           </div>
-          <div className="flex shrink-0 items-center gap-3">
+          <div className="flex shrink-0 items-center gap-2">
+            <a
+              href={siteContacts.promoSiteUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full bg-amber-400 px-3.5 py-1 font-black text-slate-950 shadow-sm transition hover:bg-amber-300"
+            >
+              <Sparkles className="h-3 w-3" />
+              <span>Aksiyaga o‘tish</span>
+            </a>
             <a
               href={siteContacts.telegramChannel}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 font-bold text-white transition hover:bg-white hover:text-red-800"
+              className="hidden items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 font-bold text-white transition hover:bg-white hover:text-red-800 sm:inline-flex"
             >
               <Send className="h-3 w-3" />
-              <span>Kanalga o‘tish</span>
-            </a>
-            <a
-              href={siteContacts.instagram}
-              target="_blank"
-              rel="noreferrer"
-              aria-label="Instagram"
-              className="hidden items-center gap-1 rounded-full bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-white/90 transition hover:bg-white hover:text-pink-600 sm:inline-flex"
-            >
-              <Instagram className="h-3 w-3" />
-              <span>Instagram</span>
+              <span>Telegram</span>
             </a>
           </div>
         </div>
@@ -113,20 +112,16 @@ export default function CorporateHeader() {
             <span>Telegram bot</span>
           </a>
 
-          {/* Telegram Free Channel Pill */}
+          {/* New Year Promo Pill */}
           <a
-            href={siteContacts.telegramChannel}
+            href={siteContacts.promoSiteUrl}
             target="_blank"
             rel="noreferrer"
-            className="hidden items-center gap-2 rounded-xl border border-sky-200 bg-sky-50 px-3 py-2.5 text-xs font-black text-sky-800 transition hover:bg-sky-100 xl:flex"
-            title="Telegram kanalimizda bepul darsliklar"
+            className="hidden items-center gap-2 rounded-xl border border-amber-300 bg-gradient-to-r from-amber-50 to-red-50 px-3 py-2.5 text-xs font-black text-red-800 shadow-sm transition hover:-translate-y-0.5 hover:border-amber-400 xl:flex"
+            title="Yangi Yil Aksiyasiga o‘tish"
           >
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-sky-400 opacity-75"></span>
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-sky-600"></span>
-            </span>
-            <Send className="h-3.5 w-3.5 text-sky-600" />
-            <span>Bepul darsliklar</span>
+            <Gift className="h-3.5 w-3.5 text-red-700" />
+            <span>Yangi Yil Aksiyasi</span>
           </a>
 
           {/* Phone Dropdown Desktop */}
@@ -194,6 +189,25 @@ export default function CorporateHeader() {
       {/* Mobile Drawer */}
       {open && (
         <nav className="mobile-menu-enter max-h-[calc(100vh-5rem)] overflow-y-auto border-t border-slate-200 bg-white px-4 py-5 shadow-2xl lg:hidden">
+          {/* New Year Promo CTA in Mobile */}
+          <a
+            href={siteContacts.promoSiteUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="mb-3 flex items-center justify-between rounded-2xl border-2 border-amber-300 bg-gradient-to-r from-red-800 via-red-700 to-rose-700 p-4 text-white shadow-lg shadow-red-700/25"
+          >
+            <div className="flex items-center gap-3">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-slate-950">
+                <Gift className="h-5 w-5" />
+              </span>
+              <div>
+                <strong className="block text-sm font-black">YANGI YIL AKSIYASI</strong>
+                <span className="text-xs text-amber-200">1+1 Prop &amp; Sovg‘ali kurslar</span>
+              </div>
+            </div>
+            <Sparkles className="h-5 w-5 text-amber-300" />
+          </a>
+
           {/* Telegram AI Bot in Mobile */}
           <a
             href={siteContacts.telegramAiBot}

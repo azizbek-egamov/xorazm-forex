@@ -245,6 +245,7 @@ export const siteContacts = {
   },
   telegramAiBot: "https://t.me/xorazmforexadminAI_bot",
   telegramAiBotUsername: "@xorazmforexadminAI_bot",
+  promoSiteUrl: process.env.NEXT_PUBLIC_PROMO_URL || "https://aksiya.xorazmforex.uz",
   telegramChannel: "https://t.me/thexorazmforex",
   telegramAdmin: "https://t.me/xfprop",
   instagram: "https://instagram.com/xorazmforex.uz",

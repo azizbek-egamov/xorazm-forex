@@ -23,6 +23,22 @@ export default function FloatingLeadBar() {
             </button>
           </div>
 
+          {/* New Year Promo Card inside Menu */}
+          <a
+            href={siteContacts.promoSiteUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="flex items-center gap-3 rounded-2xl border-2 border-amber-300 bg-gradient-to-r from-red-800 via-red-700 to-rose-700 p-3 text-white shadow-md transition hover:brightness-105"
+          >
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-400 text-slate-950">
+              <Gift className="h-5 w-5" />
+            </span>
+            <div className="text-left">
+              <strong className="block text-xs font-black">YANGI YIL AKSIYASI</strong>
+              <span className="text-[11px] text-amber-200">1+1 Prop &amp; Sovg‘ali kurslar</span>
+            </div>
+          </a>
+
           {/* Telegram AI Bot - Highlighted Card */}
           <a
             href={siteContacts.telegramAiBot}
@@ -115,19 +131,19 @@ export default function FloatingLeadBar() {
           <span>Telegram bot</span>
         </a>
 
-        {/* Free Lesson Direct Button */}
+        {/* New Year Promo Floating Direct Button */}
         <a
-          href={siteContacts.telegramChannel}
+          href={siteContacts.promoSiteUrl}
           target="_blank"
           rel="noreferrer"
-          className="group hidden items-center gap-2.5 rounded-full border-2 border-sky-400 bg-gradient-to-r from-sky-500 to-sky-600 py-2.5 pl-3.5 pr-4 text-xs font-black text-white shadow-xl shadow-sky-500/30 transition duration-300 hover:scale-105 md:inline-flex"
+          className="group hidden items-center gap-2.5 rounded-full border-2 border-amber-300 bg-gradient-to-r from-red-800 via-red-700 to-rose-700 py-2.5 pl-3.5 pr-4 text-xs font-black text-white shadow-xl shadow-red-700/35 transition duration-300 hover:scale-105 md:inline-flex"
         >
           <span className="relative flex h-2.5 w-2.5">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-white opacity-75"></span>
-            <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-amber-300"></span>
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-300 opacity-75"></span>
+            <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-amber-400"></span>
           </span>
           <Gift className="h-4 w-4 text-amber-300 transition group-hover:rotate-12" />
-          <span>BEPUL DARSLIKLAR</span>
+          <span>YANGI YIL AKSIYASI</span>
         </a>
 
         {/* Quick Menu Toggle Button */}
