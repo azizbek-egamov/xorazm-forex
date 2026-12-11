@@ -12,9 +12,9 @@ export default function HomePage() {
       <HeroSection />
       <AcademySection />
       <CoursesSection />
+      <TerminalEcosystemStrip />
       <ProcessSection />
       <PropAccountsSection />
-      <TerminalEcosystemStrip />
       <ResultsSection />
       <CorporateProofSection />
       <RiskAndFaqSection />

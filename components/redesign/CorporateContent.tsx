@@ -152,51 +152,85 @@ export function ProcessSection() {
 }
 
 export function TerminalEcosystemStrip() {
+  const modules = [
+    {
+      title: "Jonli Kotirovkalar & Grafik",
+      desc: "Real vaqt narxlari, TradingView darajasidagi grafik va bozor sessiyalari.",
+    },
+    {
+      title: "AI Bozor Xulosasi",
+      desc: "Kunlik AI tahlil, bozor kayfiyati va tezkor AI yordamchi paneli.",
+    },
+    {
+      title: "News Hub & Makro",
+      desc: "Binance, Finnhub, FRED va muhim makroiqtisodiy yangiliklar oqimi.",
+    },
+    {
+      title: "Signallar, EA & Jurnal",
+      desc: "Savdo signallari, EA robotlar do‘koni va shaxsiy treyder jurnali.",
+    },
+  ]
+
   return (
-    <section className="bg-white py-10">
+    <section id="terminal" className="scroll-mt-24 bg-[#f7f7f5] py-14 md:py-20">
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <Reveal>
-          <div className="flex flex-col justify-between gap-6 rounded-3xl border border-slate-200 bg-[#f7f7f5] p-6 shadow-sm transition hover:border-red-200 hover:shadow-md md:p-8 lg:flex-row lg:items-center">
-            <div className="flex items-start gap-4">
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-red-200 bg-white text-red-700 shadow-sm">
-                <Activity className="h-6 w-6" />
-              </span>
+          <div className="relative overflow-hidden rounded-3xl border border-red-200/80 bg-white p-6 shadow-[0_20px_50px_-24px_rgba(185,28,28,0.18)] md:p-10">
+            <div className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-red-700 via-red-500 to-rose-400" />
+
+            <div className="grid gap-8 lg:grid-cols-[1.05fr_1fr] lg:items-center">
               <div>
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-[11px] font-black uppercase tracking-[0.18em] text-red-700">
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-red-50 px-3 py-1 text-[11px] font-black uppercase tracking-[0.16em] text-red-700">
+                    <Activity className="h-3.5 w-3.5" />
                     Xorazm Forex Ekotizimi
                   </span>
-                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-0.5 text-[10px] font-black text-emerald-700">
-                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[11px] font-black text-emerald-700">
+                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
                     WEB TERMINAL
                   </span>
                 </div>
-                <h3 className="mt-1.5 text-xl font-black text-slate-950 sm:text-2xl">
-                  XORAZMFOREX 3.0 — AI Treyder Terminali
-                </h3>
-                <p className="mt-1 max-w-2xl text-sm leading-6 text-slate-600">
-                  Jonli kotirovkalar, AI bozor xulosasi, News Hub, savdo signallari, EA robotlar va treyder jurnali —
-                  barchasi bitta tahlil platformasida.
+
+                <h2 className="mt-4 text-2xl font-black tracking-tight text-slate-950 sm:text-3xl md:text-4xl">
+                  XORAZMFOREX 3.0 — <span className="text-red-700">AI Treyder Terminali</span>
+                </h2>
+
+                <p className="mt-3 max-w-xl text-sm leading-7 text-slate-600 sm:text-base">
+                  O‘quvchilar va faol treyderlar uchun yaratilgan yagona veb-terminal. Tahlil, yangiliklar, AI xulosa va
+                  savdo jurnalini bitta oynada yuriting.
                 </p>
-                <div className="mt-3 flex flex-wrap gap-2 text-[11px] font-bold text-slate-600">
-                  {["Grafik & Makro", "AI Xulosa", "Savdo Signallari", "Treyder Jurnali"].map((tag) => (
-                    <span key={tag} className="rounded-full border border-slate-200 bg-white px-3 py-1">
-                      {tag}
-                    </span>
-                  ))}
+
+                <div className="mt-6 flex flex-wrap items-center gap-3">
+                  <a
+                    href={siteContacts.terminalUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center justify-center gap-2 rounded-xl bg-red-700 px-6 py-3.5 text-sm font-black text-white shadow-lg shadow-red-700/20 transition hover:-translate-y-0.5 hover:bg-red-800"
+                  >
+                    <span>Terminalni ochish</span>
+                    <ArrowUpRight className="h-4 w-4" />
+                  </a>
+                  <span className="text-xs font-semibold text-slate-500">
+                    terminal.xorazmforex.uz • Brauzerda bepul ochiladi
+                  </span>
                 </div>
               </div>
-            </div>
 
-            <a
-              href={siteContacts.terminalUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-6 py-3.5 text-sm font-black text-slate-950 shadow-sm transition hover:border-red-600 hover:bg-red-700 hover:text-white"
-            >
-              <span>Terminalni ochish</span>
-              <ArrowUpRight className="h-4 w-4" />
-            </a>
+              <div className="grid gap-3 sm:grid-cols-2">
+                {modules.map((item) => (
+                  <div
+                    key={item.title}
+                    className="rounded-2xl border border-slate-200/90 bg-[#fafaf9] p-4 transition hover:border-red-200 hover:bg-white hover:shadow-sm"
+                  >
+                    <div className="flex items-center gap-2">
+                      <span className="h-2 w-2 rounded-full bg-red-600" />
+                      <h3 className="text-sm font-black text-slate-900">{item.title}</h3>
+                    </div>
+                    <p className="mt-1.5 text-xs leading-5 text-slate-600">{item.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </Reveal>
       </div>

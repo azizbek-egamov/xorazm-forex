@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import Image from "next/image"
-import { Bot, ChevronDown, Gift, Instagram, Menu, Phone, Send, Sparkles, X } from "lucide-react"
+import { Activity, ArrowUpRight, Bot, ChevronDown, Gift, Instagram, Menu, Phone, Send, Sparkles, X } from "lucide-react"
 import { siteContacts } from "@/lib/site-data"
 
 const links = [
@@ -93,6 +93,16 @@ export default function CorporateHeader() {
               {label}
             </button>
           ))}
+          <a
+            href={siteContacts.terminalUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-extrabold text-slate-800 transition hover:border-red-200 hover:bg-red-50 hover:text-red-700"
+          >
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+            <span>AI Terminal</span>
+            <ArrowUpRight className="h-3.5 w-3.5 opacity-70" />
+          </a>
         </nav>
 
         <div className="flex items-center gap-2.5">
@@ -262,6 +272,21 @@ export default function CorporateHeader() {
                 {label}
               </button>
             ))}
+            <a
+              href={siteContacts.terminalUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-2 flex items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-bold text-slate-900 transition hover:border-red-200 hover:bg-red-50 hover:text-red-700"
+            >
+              <span className="flex items-center gap-2.5">
+                <Activity className="h-4 w-4 text-red-700" />
+                <span>AI Treyder Terminali</span>
+                <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-black text-emerald-700">
+                  WEB
+                </span>
+              </span>
+              <ArrowUpRight className="h-4 w-4 text-slate-400" />
+            </a>
           </div>
 
           {/* Phone Numbers block in Mobile */}
