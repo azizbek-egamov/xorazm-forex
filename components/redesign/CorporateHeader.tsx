@@ -59,10 +59,10 @@ export default function CorporateHeader() {
       </div>
 
       {/* Main Header Bar */}
-      <div className="mx-auto flex h-20 max-w-[1440px] items-center justify-between px-4 sm:px-6 lg:px-10">
+      <div className="mx-auto flex h-20 max-w-[1440px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-10">
         <button
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="flex items-center gap-3"
+          className="flex shrink-0 items-center gap-3"
           aria-label="Bosh sahifaga qaytish"
         >
           <Image
@@ -71,79 +71,90 @@ export default function CorporateHeader() {
             width={64}
             height={64}
             priority
-            className="h-12 w-12 object-contain"
+            className="h-11 w-11 shrink-0 object-contain"
           />
-          <div className="hidden text-left sm:block">
-            <strong className="block text-lg font-black leading-none tracking-tight text-slate-950">
+          <div className="hidden whitespace-nowrap text-left sm:block">
+            <strong className="block text-base font-black leading-none tracking-tight text-slate-950 xl:text-lg">
               XORAZM FOREX
             </strong>
-            <span className="mt-1 block text-[10px] font-bold uppercase tracking-[0.2em] text-red-700">
+            <span className="mt-1 block text-[10px] font-bold uppercase tracking-[0.18em] text-red-700">
               Trading Academy
             </span>
           </div>
         </button>
 
-        <nav className="hidden items-center gap-6 lg:flex" aria-label="Asosiy navigatsiya">
+        <nav className="hidden items-center gap-5 lg:flex xl:gap-7" aria-label="Asosiy navigatsiya">
           {links.map(([label, id]) => (
             <button
               key={id}
               onClick={() => goTo(id)}
-              className="text-sm font-bold text-slate-600 transition hover:text-red-700"
+              className="whitespace-nowrap text-sm font-bold text-slate-600 transition hover:text-red-700"
             >
               {label}
             </button>
           ))}
-          <a
-            href={siteContacts.terminalUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-extrabold text-slate-800 transition hover:border-red-200 hover:bg-red-50 hover:text-red-700"
-          >
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-            <span>AI Terminal</span>
-            <ArrowUpRight className="h-3.5 w-3.5 opacity-70" />
-          </a>
         </nav>
 
-        <div className="flex items-center gap-2.5">
-          {/* Telegram AI Bot Pill */}
-          <a
-            href={siteContacts.telegramAiBot}
-            target="_blank"
-            rel="noreferrer"
-            className="hidden items-center gap-2 rounded-xl border border-red-200 bg-red-50/80 px-3 py-2.5 text-xs font-black text-red-700 shadow-sm transition hover:bg-red-100 hover:border-red-300 md:flex"
-            title="Telegram AI Bot: Tariflar va Hisob xaridi (@xorazmforexadminAI_bot)"
-          >
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-red-400 opacity-75"></span>
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-red-600"></span>
-            </span>
-            <Bot className="h-3.5 w-3.5 text-red-700" />
-            <span>Telegram bot</span>
-          </a>
+        <div className="flex shrink-0 items-center gap-2">
+          {/* AI Terminal Icon Button + Hover Tooltip */}
+          <div className="group relative hidden md:block">
+            <a
+              href={siteContacts.terminalUrl}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="AI Treyder Terminali"
+              className="relative flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-slate-700 transition hover:border-red-200 hover:bg-red-50 hover:text-red-700"
+            >
+              <Activity className="h-4 w-4" />
+              <span className="absolute -right-0.5 -top-0.5 flex h-2.5 w-2.5">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+                <span className="relative inline-flex h-2.5 w-2.5 rounded-full border-2 border-white bg-emerald-500" />
+              </span>
+            </a>
+            <div className="pointer-events-none absolute right-0 top-full z-50 mt-2.5 w-56 translate-y-1 rounded-2xl border border-slate-200 bg-white p-3 opacity-0 shadow-xl transition duration-200 group-hover:translate-y-0 group-hover:opacity-100">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-xs font-black text-slate-900">AI Treyder Terminali</span>
+                <ArrowUpRight className="h-3.5 w-3.5 text-red-700" />
+              </div>
+              <p className="mt-1 text-[11px] leading-4 text-slate-500">
+                Jonli grafik, AI bozor xulosasi va savdo signallari
+              </p>
+            </div>
+          </div>
 
-          {/* New Year Promo Pill */}
-          <a
-            href={siteContacts.promoSiteUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="hidden items-center gap-2 rounded-xl border border-red-200 bg-red-50 px-3 py-2.5 text-xs font-black text-red-700 shadow-sm transition hover:-translate-y-0.5 hover:border-red-300 hover:bg-red-100 xl:flex"
-            title="Yangi Yil Aksiyasiga o‘tish"
-          >
-            <Gift className="h-3.5 w-3.5 text-red-700" />
-            <span>Yangi Yil Aksiyasi</span>
-          </a>
+          {/* Telegram AI Bot Icon Button + Hover Tooltip */}
+          <div className="group relative hidden md:block">
+            <a
+              href={siteContacts.telegramAiBot}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Telegram AI Bot"
+              className="relative flex h-10 w-10 items-center justify-center rounded-xl border border-red-200 bg-red-50/80 text-red-700 transition hover:border-red-300 hover:bg-red-100"
+            >
+              <Bot className="h-4 w-4" />
+              <span className="absolute -right-0.5 -top-0.5 flex h-2.5 w-2.5">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-red-400 opacity-75" />
+                <span className="relative inline-flex h-2.5 w-2.5 rounded-full border-2 border-white bg-red-600" />
+              </span>
+            </a>
+            <div className="pointer-events-none absolute right-0 top-full z-50 mt-2.5 w-52 translate-y-1 rounded-2xl border border-slate-200 bg-white p-3 opacity-0 shadow-xl transition duration-200 group-hover:translate-y-0 group-hover:opacity-100">
+              <span className="block text-xs font-black text-red-700">Telegram AI Bot</span>
+              <p className="mt-1 text-[11px] leading-4 text-slate-500">
+                24/7 tariflar ma’lumoti va hisoblar xaridi
+              </p>
+            </div>
+          </div>
 
           {/* Phone Dropdown Desktop */}
           <div className="relative hidden xl:block">
             <button
               onClick={() => setPhoneDropdown(!phoneDropdown)}
               onBlur={() => setTimeout(() => setPhoneDropdown(false), 200)}
-              className="flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-xs font-bold text-slate-800 transition hover:border-red-200 hover:bg-red-50/50"
+              className="flex h-10 items-center gap-2 whitespace-nowrap rounded-xl border border-slate-200 bg-white px-3.5 text-xs font-bold text-slate-800 transition hover:border-red-200 hover:bg-red-50/50"
             >
-              <Phone className="h-3.5 w-3.5 text-red-700" />
+              <Phone className="h-3.5 w-3.5 shrink-0 text-red-700" />
               <span>{siteContacts.officePhones[0].number}</span>
-              <ChevronDown className="h-3.5 w-3.5 text-slate-400" />
+              <ChevronDown className="h-3.5 w-3.5 shrink-0 text-slate-400" />
             </button>
 
             {phoneDropdown && (
@@ -179,7 +190,7 @@ export default function CorporateHeader() {
           {/* Direct CTA */}
           <button
             onClick={() => goTo("courses")}
-            className="hidden rounded-xl bg-red-700 px-5 py-3 text-sm font-bold text-white shadow-md shadow-red-700/20 transition hover:bg-red-800 sm:block"
+            className="hidden h-10 whitespace-nowrap rounded-xl bg-red-700 px-5 text-sm font-bold text-white shadow-md shadow-red-700/20 transition hover:bg-red-800 sm:inline-flex sm:items-center"
           >
             Kursni tanlash
           </button>
@@ -187,7 +198,7 @@ export default function CorporateHeader() {
           {/* Mobile Menu Toggle */}
           <button
             onClick={() => setOpen((value) => !value)}
-            className="rounded-xl border border-slate-200 p-3 text-slate-800 lg:hidden"
+            className="rounded-xl border border-slate-200 p-2.5 text-slate-800 lg:hidden"
             aria-expanded={open}
             aria-label="Mobil menyu"
           >
