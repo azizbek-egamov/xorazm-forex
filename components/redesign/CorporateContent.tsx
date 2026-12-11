@@ -3,6 +3,8 @@
 import { useState, type FormEvent } from "react"
 import Image from "next/image"
 import {
+  Activity,
+  ArrowUpRight,
   BarChart3,
   BookOpenCheck,
   Bot,
@@ -144,6 +146,59 @@ export function ProcessSection() {
             ))}
           </div>
         </div>
+      </div>
+    </section>
+  )
+}
+
+export function TerminalEcosystemStrip() {
+  return (
+    <section className="bg-white py-10">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
+        <Reveal>
+          <div className="flex flex-col justify-between gap-6 rounded-3xl border border-slate-200 bg-[#f7f7f5] p-6 shadow-sm transition hover:border-red-200 hover:shadow-md md:p-8 lg:flex-row lg:items-center">
+            <div className="flex items-start gap-4">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-red-200 bg-white text-red-700 shadow-sm">
+                <Activity className="h-6 w-6" />
+              </span>
+              <div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-[11px] font-black uppercase tracking-[0.18em] text-red-700">
+                    Xorazm Forex Ekotizimi
+                  </span>
+                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-0.5 text-[10px] font-black text-emerald-700">
+                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+                    WEB TERMINAL
+                  </span>
+                </div>
+                <h3 className="mt-1.5 text-xl font-black text-slate-950 sm:text-2xl">
+                  XORAZMFOREX 3.0 — AI Treyder Terminali
+                </h3>
+                <p className="mt-1 max-w-2xl text-sm leading-6 text-slate-600">
+                  Jonli kotirovkalar, AI bozor xulosasi, News Hub, savdo signallari, EA robotlar va treyder jurnali —
+                  barchasi bitta tahlil platformasida.
+                </p>
+                <div className="mt-3 flex flex-wrap gap-2 text-[11px] font-bold text-slate-600">
+                  {["Grafik & Makro", "AI Xulosa", "Savdo Signallari", "Treyder Jurnali"].map((tag) => (
+                    <span key={tag} className="rounded-full border border-slate-200 bg-white px-3 py-1">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            <a
+              href={siteContacts.terminalUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-6 py-3.5 text-sm font-black text-slate-950 shadow-sm transition hover:border-red-600 hover:bg-red-700 hover:text-white"
+            >
+              <span>Terminalni ochish</span>
+              <ArrowUpRight className="h-4 w-4" />
+            </a>
+          </div>
+        </Reveal>
       </div>
     </section>
   )
@@ -879,6 +934,16 @@ export function Footer() {
             >
               <Gift className="h-3.5 w-3.5" />
               <span>Telegramda bepul darslar</span>
+            </a>
+            <a
+              href={siteContacts.terminalUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-2 inline-flex items-center gap-2 rounded-xl border border-red-800/80 bg-red-950/60 px-3.5 py-2 text-xs font-semibold text-red-100 transition hover:bg-red-900/70 hover:text-white"
+            >
+              <Activity className="h-3.5 w-3.5 text-emerald-300" />
+              <span>AI Treyder Terminali</span>
+              <ArrowUpRight className="h-3 w-3 opacity-70" />
             </a>
           </div>
         </div>

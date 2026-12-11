@@ -3,7 +3,7 @@ import HeroSection from "@/components/redesign/HeroSection"
 import CoursesSection from "@/components/redesign/CoursesSection"
 import PropAccountsSection from "@/components/redesign/PropAccountsSection"
 import FloatingLeadBar from "@/components/redesign/FloatingLeadBar"
-import { AcademySection, ContactSection, CorporateProofSection, Footer, ProcessSection, ResultsSection, RiskAndFaqSection } from "@/components/redesign/CorporateContent"
+import { AcademySection, ContactSection, CorporateProofSection, Footer, ProcessSection, ResultsSection, RiskAndFaqSection, TerminalEcosystemStrip } from "@/components/redesign/CorporateContent"
 
 export default function HomePage() {
   return (
@@ -14,6 +14,7 @@ export default function HomePage() {
       <CoursesSection />
       <ProcessSection />
       <PropAccountsSection />
+      <TerminalEcosystemStrip />
       <ResultsSection />
       <CorporateProofSection />
       <RiskAndFaqSection />
